@@ -1,0 +1,8 @@
+*node_modules/
+*.env
+*.env.example
+*.log
+*docs/
+*.DS_Store
+*postman/
+*tests/

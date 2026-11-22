@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f5f0">
+    <meta name="description" content="A considered storefront and inventory workspace.">
+    <title>Clay & Coast — Store</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <a class="brand" href="/" aria-label="Clay and Coast home">
+          <span class="brand-mark">C<span>.</span></span>
+          <span class="brand-name">clay<span>&</span>coast<small>GOODS FOR EVERY DAY</small></span>
+        </a>
+        <div class="side-label" id="nav-label">YOUR STORE</div>
+        <nav class="side-nav" id="navigation"></nav>
+        <div class="sidebar-bottom">
+          <div class="connection"><span class="status-dot"></span><span>Connected to your store</span></div>
+          <button class="user-card" id="user-button" type="button"></button>
+        </div>
+      </aside>
+      <main class="main">
+        <header class="topbar">
+          <button class="mobile-brand" id="mobile-menu" type="button" aria-label="Open navigation">☰</button>
+          <div class="breadcrumb" id="breadcrumb">Store <span>/</span> Discover</div>
+          <div class="top-actions">
+            <label class="top-search"><span aria-hidden="true">⌕</span><input id="global-search" type="search" placeholder="Search products..." autocomplete="off"></label>
+            <button class="icon-button cart-shortcut" id="cart-shortcut" type="button" aria-label="Open cart">♧<span class="cart-count" id="cart-count">0</span></button>
+            <button class="avatar-button" id="top-user" type="button" aria-label="Account"></button>
+          </div>
+        </header>
+        <div class="content" id="content" aria-live="polite"></div>
+      </main>
+    </div>
+    <div class="toast-region" id="toast-region" aria-live="polite"></div>
+    <dialog class="modal" id="modal"></dialog>
+  </body>
+</html>
