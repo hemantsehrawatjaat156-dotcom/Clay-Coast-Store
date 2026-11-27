@@ -25,7 +25,7 @@ and people are notified in real time when orders or stock change.
 
 ## Prerequisites
 
-- Node.js 18 or newer
+- Node.js 20.19.0 or newer (required by the installed Mongoose version)
 - MongoDB 6 or newer running locally (or a MongoDB Atlas connection string)
 - Docker Desktop is an alternative for running MongoDB locally
 
