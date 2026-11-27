@@ -6,19 +6,24 @@ const { initSockets } = require('./sockets');
 const registerListeners = require('./events/listeners');
 
 const start = async () => {
-  await connectDB();
+    await connectDB();
 
-  // Socket.IO runs on the same HTTP server as Express
-  const server = http.createServer(app);
-  initSockets(server);
-  registerListeners();
+    // Create HTTP server
+    const server = http.createServer(app);
 
-  server.listen(config.port, () => {
-    console.log(`Server running on http://localhost:${config.port}`);
-  });
+    // Initialize Socket.IO
+    initSockets(server);
+    registerListeners();
+
+    // Render dynamic port
+    const PORT = process.env.PORT || config.port || 5000;
+
+    server.listen(PORT, '0.0.0.0', () => {
+        console.log(`Server running on port ${PORT}`);
+    });
 };
 
 start().catch((err) => {
-  console.error('Failed to start the server:', err);
-  process.exit(1);
+    console.error('Failed to start the server:', err);
+    process.exit(1);
 });
